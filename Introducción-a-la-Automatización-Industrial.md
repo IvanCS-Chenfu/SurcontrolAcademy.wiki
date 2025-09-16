@@ -9,3 +9,6 @@
 - Flexibilidad y Adaptabilidad: Se pueden reprogramar para adaptarse a cambios.
 - Seguridad Laboral: Reducir el riesgo de lesiones.
 - Recopilación y Análisis de Datos: Para mejorar.
+
+# 3. Inconvenientes
+- Dinero: Gran inversión inicial.
