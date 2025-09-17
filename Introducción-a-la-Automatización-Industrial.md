@@ -30,3 +30,33 @@
 - Integración de Sistemas: En la automatización se pueden conectar y coordinar varios sistemas y dispositivos.
 - HMI (Human-Machine Interface): Permiten a los operadores el monitoreo y el congrol del sistema.
 
+# 3. TIPOS DE SISTEMAS DE AUTOMATIZACIÓN INDUSTRIAL
+## 3.1. Tipos
+- Automatización Fija: Función única de manera repetitiva.
+- Automatización Programable: Sistemas reprogramables.
+- Automatización Flexible: Un programa hace varias tareas.
+- Automatización Integrada: Programar varios sitemas para que realicen una tarea conjunta.
+- Automatización de Línea de Producción: Linea de montaje completa (cada fase realiza una tarea). El proceso suele estar estandarizado.
+- Automatización de Celdas de Fabricación: Parecido a la anterior pero a pequeña escala. Varias máquinas trabajando juntas.
+- Automatización de Procesos Continuos: Operaciones que no se interrumpen. 
+- Automatización de Procesos Discretos: Productos que se realizan en distintas etapas específicas.
+
+## 3.2. Diferencias
+- Nivel de Flexibilidad: Permitir ajustes y adaptaciones.
+- Variedad de Tareas: Cantidad de tareas que puede realizar.
+- Personalización: Capacidad de programar a tu gusto.
+- Tipo de Proceso: Operaciones con etapas definidas o que fluyen constantemente.
+- Costo y Complejidad: Los sistemas flexibles y avanzados son más costosos y complejos de implementar.
+
+# 4. VENTAJAS Y DESVENTAJAS DE LA AUTOMATIZACIÓN INDUSTRIAL
+## 4.1. Ventajas
+- Mejora de la Eficiencia: Trabajan las 24 horas del día a la misma intensidad.
+- Mayor Productividad: Más rapidez en la ejecutación de la tarea.
+- Consistencia y Calidad: Llevan tareas con un alto nivel de precisión reduciendo los errores humanos.
+- Reducción de Costos Laborales: Se requiere menos personal.
+- Mayor Seguridad: Los operarios dejan de realizar tareas peligrosas y agotadoras.
+- Felxibilidad y Adaptabilidad: 
+- Recopilación de Datos y Análisis:
+
+## 4.2.
+
