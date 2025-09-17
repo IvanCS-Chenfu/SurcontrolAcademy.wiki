@@ -1,8 +1,9 @@
-# 1. Descripción
+# 1. INTRODUCCIÓN
+## 1.1. Descripción
 - Automatización Industrial: Imprescindible en los procesos de manufactura y producción. Busca reemplazar tareas repetitivas.
 - PLC (Controlador Lógico Programable): Controlan las máquinas y procesos.
 
-# 2. Beneficios
+## 1.2. Beneficios
 - Eficiencia Operativa: Reduce el tiempo para realizar una tarea.
 - Mejora de la Calidad: Mayor precisión y consistencia.
 - Reducción de Costos: A largo plazo (mantenimiento y eficiencia del uso de los recursos).
@@ -10,5 +11,23 @@
 - Seguridad Laboral: Reducir el riesgo de lesiones.
 - Recopilación y Análisis de Datos: Para mejorar.
 
-# 3. Inconvenientes
+## 1.3. Inconvenientes
 - Dinero: Gran inversión inicial.
+- Aprendizaje: Capacitar a los trabajadores es más costoso.
+- Menor Mano de Obra: Pérdida de trabajo.
+
+# 2. DESCRIPCIÓN Y CONCEPTOS BÁSICOS
+## 2.1. Definiciones
+- Automatización: Proceso de utilizar tecnología para realizar tareas de manera automática.
+- Control Automático: Conjunto de algoritmos que permite a un sistema tomar decisiones.
+- Sensores: Obtener información del entorno.
+- Actuadores:
+- PLCs:
+- Sistemas SCADA (Supervisory Control and Data Acquisition):
+- Robótica Industrial:
+- Automatización de Procesos:
+- Automatización de Manufactura:
+- Integración de Sistemas:
+- HMI (Human-Machine Interface):
+
+
