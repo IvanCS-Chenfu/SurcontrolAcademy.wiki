@@ -21,13 +21,12 @@
 - Automatización: Proceso de utilizar tecnología para realizar tareas de manera automática.
 - Control Automático: Conjunto de algoritmos que permite a un sistema tomar decisiones.
 - Sensores: Obtener información del entorno.
-- Actuadores:
-- PLCs:
-- Sistemas SCADA (Supervisory Control and Data Acquisition):
-- Robótica Industrial:
-- Automatización de Procesos:
-- Automatización de Manufactura:
-- Integración de Sistemas:
-- HMI (Human-Machine Interface):
-
+- Actuadores: Realizan acciones físicas.
+- PLCs: Utilizados para controlar máquinas y procesos.
+- Sistemas SCADA (Supervisory Control and Data Acquisition): Supervisan y controlan procesos a tiempo real.
+- Robótica Industrial: Diseño y contrucción de robots industriales.
+- Automatización de Procesos: Automatizan una operación controlando y monitoreando.
+- Automatización de Manufactura: Operaciones secuenciales (Ensamblaje, mecanizado, embalaje... )
+- Integración de Sistemas: En la automatización se pueden conectar y coordinar varios sistemas y dispositivos.
+- HMI (Human-Machine Interface): Permiten a los operadores el monitoreo y el congrol del sistema.
 
