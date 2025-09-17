@@ -55,8 +55,15 @@
 - Consistencia y Calidad: Llevan tareas con un alto nivel de precisión reduciendo los errores humanos.
 - Reducción de Costos Laborales: Se requiere menos personal.
 - Mayor Seguridad: Los operarios dejan de realizar tareas peligrosas y agotadoras.
-- Felxibilidad y Adaptabilidad: 
-- Recopilación de Datos y Análisis:
+- Felxibilidad y Adaptabilidad: Reprogramación y reconfiguración de las máquinas. 
+- Recopilación de Datos y Análisis: Con los datos obtenidos se pueden mejorar los procesos.
 
-## 4.2.
+## 4.2. Desventajas
+- Costo Inicial Elevado: No todas las empresas pueden automatizarse.
+- Desempleo y Cambio de Habilidades Requeridas: Se pierden puestos de trabajo. Y las habilidades de los trabajadores serán distintas (mantenimiento, programación...)
+- Dependencia Tecnológica: En caso de fallos o avances tecnológicos rápidos, puede exponer errores a las empresas.
+- Falta de Flexibilidad en Pequeñas Escalas: En varios procesos, la automatización no es viable.
+- Complejidad y Mantenimiento: Se necesita personal para el mantenimiento.
+- Dificultad en Cambios Rápidos: Dificultades de adaptación.
+- Riesgos de Interrupción: En caso de falla, la producción puede detenerse por completo.
 
