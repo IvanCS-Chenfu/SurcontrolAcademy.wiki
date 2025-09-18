@@ -33,7 +33,7 @@
 
 <img width="500" height="164" alt="image" src="https://github.com/user-attachments/assets/8c5e952c-b4d1-439e-bd43-495d1dc2274b" />
 
-- Actuadires de Diafragma Hidráulicos:
+- Actuadires de Diafragma Hidráulicos: La presión del fluido hace que varíe la posición del diafragma realizando movimientos lineales.
 
 <img width="100" height="164" alt="image" src="https://github.com/user-attachments/assets/0c4cf6ac-2bd9-4888-8553-32f0a69a680b" />
 
