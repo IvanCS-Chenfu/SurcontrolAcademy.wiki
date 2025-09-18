@@ -3,7 +3,7 @@
 - Sensores: Dispositivos que miden variables específicas. Convierten una señal física en una eléctrica o electrónica con el fin de ser interpretada.
 - Actuadores: Componentes que convierten señales eléctricas, neumáticas o hidráulicas en señales físicas.
 # 2. TIPOS
-## 2.1. Actuadores Neumáticos
+## 2.1. Actuadores Neumáticos (Rápidos y Eficientes)
 - Cilindros Neumáticos de Simple Efecto: Un puerto de aire comprimido hace que el pistón se mueva en una dirección. Para moverlo hacia atrás se necesita una fuerza externa.
 
 <img width="400" height="164" alt="image" src="https://github.com/user-attachments/assets/da84824a-e02b-413c-b74d-5f078f17a653" />
@@ -33,7 +33,7 @@
 <img width="100" height="164" alt="image" src="https://github.com/user-attachments/assets/0af7d64a-a1f2-4ac8-94eb-783a80cdf392" />
 
 
-## 2.2. Actuadores Hidráulicos
+## 2.2. Actuadores Hidráulicos (Potentes)
 - Cilindros Hidráulicos de Simple Efecto: Utilizan la presión del fluido para mover un cilindro hacia delante. Para moverlo hacia atrás se necesita una fuerza externa.
 
 <img width="400" height="164" alt="image" src="https://github.com/user-attachments/assets/d21a9a84-4410-4667-932c-fe780f5775d6" />
@@ -59,7 +59,7 @@
 <img width="100" height="164" alt="image" src="https://github.com/user-attachments/assets/0c4cf6ac-2bd9-4888-8553-32f0a69a680b" />
 
 
-## 2.3. Actuadores Eléctricos
+## 2.3. Actuadores Eléctricos (Precisos y Versátiles)
 - Actuadores Lineales: Convierten el movimiento de rotación de un motor eléctrico a un movimiento lineal. Ej: Husillo a tuerca, Correa dentada, Piñón y cremallera...
 
 <img width="303" height="164" alt="image" src="https://github.com/user-attachments/assets/8e6ad807-9005-49a4-b89a-5fec087b6c84" />
