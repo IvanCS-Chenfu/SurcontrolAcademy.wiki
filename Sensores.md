@@ -65,59 +65,57 @@
 - Tubo Bourdon: Un tubo en forma de "C" se deforma debido a la presión.
 
 ## 2.5. Sensores de Velocidad
-- Efecto Hall:
-- Encoders:
-- Ópticos:
-- Ultrasónicos:
-- Doppler Shift Sensors:
+- Efecto Hall: Detectan cambios en el campo magnético causados por objetos metálicos cercanos en rotación.
+- Encoders: Convierten el movimiento rotativo o lineal en una señal eléctrica.
+- Ópticos: Utilizan rayos de luz y detectores para medir la velocidad de un objeto.
+- Ultrasónicos: Derivada de la posición. 
+- Doppler Shift Sensors: Cambios en la frecuencia basados en el Efecto Doppler.
 
 ## 2.6. Sensores de Posición
-- Magnéticos:
-- Encoders:
-- Potenciómetros:
-- Ópticos:
-- Ultrasónicos:
-- Efecto Hall:
+- Magnéticos: Emiten un campo y detectan cambios en dicho campo.
+- Potenciómetros: El valor de la resistencia cambia con la posición.
+- Ópticos, Encoders, Ultrasónicos y Efecto Hall.
 
 ## 2.7. Sensores de Humedad
-- Capacitancia:
-- Resistencia:
-- Difracción de la Luz:
-- Absorción de Higroscópicos:
+- Capacitancia
+- Resistencia
+- Difracción de la Luz
+- Absorción de Higroscópicos
 
 ## 2.8. Sensores de Luz
-- Fotocélulas de Efecto Fotoeléctrico:
-- Fotodiodos:
-- Fototransistores:
-- Fotocélulas de Células Solares:
-- Fotomultiplicadores:
-- Fotodetectores de Silicio (SiPM):
+- Fotocélulas de Efecto Fotoeléctrico
+- Fotodiodos
+- Fototransistores
+- Fotocélulas de Células Solares
+- Fotomultiplicadores
+- Fotodetectores de Silicio (SiPM)
 
 ## 2.9. Sensores de Gas
-- Electroquímicos:
-- Catalíticos:
-- Semiconductores:
-- Película Gruesa (Thick Film):
-- Ópticos:
-- Infrarrojos:
+- Electroquímicos
+- Catalíticos
+- Semiconductores
+- Película Gruesa (Thick Film)
+- Ópticos
+- Infrarrojos
 
 ## 2.10. Sensores de Vibración
-- Aceleración (Acelerómetros):
-- Velocidad:
-- Desplazamiento:
-- Frecuencia:
+- Aceleración (Acelerómetros): Miden la aceleración.
+- Velocidad: Sensores de velocidad.
+- Desplazamiento: Sensores de posición.
+- Frecuencia: Miden la frecuencia de las vibraciones.
 
 ## 2.11. Sensores de Fuerza y Tensión
+- Células de Carga y Sensores de Tensión. 
 
 ## 2.12. Sensores de Imagen y Visión
-- Cámaras CCD (Carga Acoplada):
-- Cámaras CMOS (Complementary Metal-Oxide-Semiconductor):
-- Cámaras Hiperespectrales:
-- Cámaras Térmicas:
-- Cámaras 3D:
+- Cámaras CCD (Carga Acoplada)
+- Cámaras CMOS (Complementary Metal-Oxide-Semiconductor)
+- Cámaras Hiperespectrales
+- Cámaras Térmicas
+- Cámaras 3D
 
 ## 2.13. Sensores de Sonido
-- Condensador:
-- Electrodinámicos (Dinámicos):
-- Cinta:
-- Cristal Piezoeléctrico:
+- Condensador
+- Electrodinámicos (Dinámicos)
+- Cinta
+- Cristal Piezoeléctrico
