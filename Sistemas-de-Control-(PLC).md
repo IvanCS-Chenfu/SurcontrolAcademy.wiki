@@ -122,11 +122,13 @@
 <img width="885" height="523" alt="image" src="https://github.com/user-attachments/assets/80567205-c7f5-4b7b-b423-112f1987395a" />
 
 - Características
-   - 
-   - 
-   - 
-   - 
-   - 
-   - 
-   - 
-   - 
+   - Representación Gráfica de Secuencias
+   - Modelado de Estados y Transiciones
+   - Enfoque en la Temporalidad
+   - Fácil Identificación de Estados y Transiciones
+   - Programación de Máquinas Secuenciales
+   - Fácil Depuración
+   - Eficiencia en el Diseño
+   - Modelado de Procesos Basados en Eventos
+   - Fácil de Entender por Personas No Técnicas
+   - Seguimiento de Progresión
