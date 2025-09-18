@@ -27,5 +27,57 @@
 <img width="885" height="381" alt="image" src="https://github.com/user-attachments/assets/fb3fd8a6-70ae-4178-bd6a-6bf6e7604e48" />
 
 # 3. OPERACIONES BÁSICAS DE LOS PLCs
+## 3.1. Operaciones Lógicas
+- AND (Y): Da "true" cuando todas las entradas están en "true"
 
-# 4. PROGRAMACIÓN LADDER
+<img width="405" height="179" alt="image" src="https://github.com/user-attachments/assets/5ede8d6e-9004-46db-a693-544029fdecd4" />
+
+- OR (O): Da "true" cuando una o más entradas están a "true"
+
+<img width="405" height="179" alt="image" src="https://github.com/user-attachments/assets/d3fa5270-aa25-45ba-8031-d6e1223cf26a" />
+
+- NOT (NO): Invierte la entrada
+
+<img width="325" height="127" alt="image" src="https://github.com/user-attachments/assets/a80935f9-7d42-48cc-9fd5-f33cc328ab99" />
+
+- Diagramas
+
+<img width="873" height="611" alt="image" src="https://github.com/user-attachments/assets/7768a399-698a-4609-997e-60c193b4ef3f" />
+
+
+## 3.2. Operaciones de Comparación
+- Igual (=): Da "true" cuando dos valores son iguales.
+- Mayor que (>) y Menor que (<): Da "true" cuando un valor es mayor o menor que otro.
+
+## 3.3. Operaciones Aritméticas
+- Suma (+): Devuelve la suma de dos valores numéricos.
+- Resta (-): Devuelve la resta de dos valores numéricos.
+- Multiplicación (*): Devuelve el producto de dos valores numéricos.
+- División (/): Devuelve el cociente de dos valores numéricos.
+
+## 3.4. Temporizadores y Contadores
+- Temporizador: Retrasa una acción.
+- Contador: Sigue el número de veces que se cumple una condición.
+
+## 3.5. Saltos y Etiquetas
+- Salto Condicional: Salta a una instrucción diferente (bifurcaciones).
+- Etiquetas: Identifica ubicaciones específicas. Facilitan las referencias a distintas partes del código.
+
+# 4. NORMA IEC 61131
+# 4.1. Lenguaje de Escalera o Ladder Diagram (LD):
+- Explicación: Similar a los diagramas eléctricos tradicionales. Utilizado para programar secuencias lógicas discretas y útil para los sistemas de control simples.
+
+<img width="845" height="383" alt="image" src="https://github.com/user-attachments/assets/786d3695-87e1-464f-a6ae-a20466ab838a" />
+
+- Elementos: Símbolos, Bobinas y Relés.
+
+- Características
+   - Representación Visual Intuitiva
+   - Transición desde Diagramas Eléctricos
+   - Fácil Representación de Lógica Discreta
+   - Fácil Depuración y Mantenimiento
+   - Rápido Diseño de Lógica Secuencial
+   - Amplia Disponibilidad de Recursos
+   - Cambio Fácil de Estado
+   - Interfaz con Electricístas
+   - Simulación y Verificación
