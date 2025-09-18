@@ -25,3 +25,7 @@
 - Escaneo de Nuevas Entradas: Volvemos al principio del bucle.
 
 <img width="885" height="381" alt="image" src="https://github.com/user-attachments/assets/fb3fd8a6-70ae-4178-bd6a-6bf6e7604e48" />
+
+# 3. OPERACIONES BÁSICAS DE LOS PLCs
+
+# 4. PROGRAMACIÓN LADDER
