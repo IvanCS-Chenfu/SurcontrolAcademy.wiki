@@ -106,9 +106,21 @@
 
 - Características
    - Flexibilidad en la Expresión Lógica
-   -
-   -
-   -
-   -
-   -
-   -
+   - Programación más Estructurada
+   - Manipulación de Datos y Cálculos
+   - Facilita el Uso de Variables
+   - Programación Orientada a Objetos
+   - Interfaz con Otros Lenguajes
+   - Mayor Control sobre la Lógica
+   - Análisis y Depuración Precisos
+   - Conexión con Operaciones Matemáticas
+   - Transferencia de Habilidades
+
+## 4.4. Diagrama de Funciones Secuenciales (SFC)
+- Explicacion: No es tan utilizado. Modela sistemas de control basados en estados y describe secuencias de operaciones y comportamientos.
+
+<img width="885" height="523" alt="image" src="https://github.com/user-attachments/assets/80567205-c7f5-4b7b-b423-112f1987395a" />
+
+- Características
+   - 
+   - 
