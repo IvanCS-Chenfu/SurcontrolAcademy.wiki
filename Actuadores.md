@@ -13,12 +13,30 @@
 - Actuadres de Diafragma:
 
 ## 2.2. Actuadores Hidráulicos
-- Cilindros Hidráulicos de Simple Efecto:
-- Cilindros Hidráulicos de Doble Efecto:
-- Actuadores Giratorios Hidráulicos (Motores Hidráulicos):
-- Actuadores de Paleta Hidráulicos:
-- Actuadores Telescópicos Hidráulicos:
+- Cilindros Hidráulicos de Simple Efecto: Utilizan la presión del fluido para mover un cilindro hacia delante. Para moverlo hacia atrás se necesita una fuerza externa.
+
+<img width="400" height="164" alt="image" src="https://github.com/user-attachments/assets/d21a9a84-4410-4667-932c-fe780f5775d6" />
+
+- Cilindros Hidráulicos de Doble Efecto: Tienen dos cámaras de fluido para mover el pistón en ambos sentidos.
+
+<img width="400" height="164" alt="image" src="https://github.com/user-attachments/assets/abd61477-9cdb-480d-b75a-737f0dd140a1" />
+
+- Actuadores Giratorios Hidráulicos (Motores Hidráulicos): Utilizan un flujo de fluido para realizar el giro.
+
+<img width="400" height="164" alt="image" src="https://github.com/user-attachments/assets/bcff2814-d044-497f-ae70-88aec7c9dc0e" />
+
+- Actuadores de Paleta Hidráulicos: Usan paletas accionadas por el fluido con el fin de generar un movimiento lineal o rotativo.
+
+<img width="300" height="164"  alt="image" src="https://github.com/user-attachments/assets/a39335a4-f653-41fa-bba3-270691f2230e" />
+
+- Actuadores Telescópicos Hidráulicos: Cilindros que se desplazan uno dentro del otro.
+
+<img width="500" height="164" alt="image" src="https://github.com/user-attachments/assets/8c5e952c-b4d1-439e-bd43-495d1dc2274b" />
+
 - Actuadires de Diafragma Hidráulicos:
+
+<img width="100" height="164" alt="image" src="https://github.com/user-attachments/assets/0c4cf6ac-2bd9-4888-8553-32f0a69a680b" />
+
 
 ## 2.3. Actuadores Eléctricos
 - Actuadores Lineales: Convierten el movimiento de rotación de un motor eléctrico a un movimiento lineal. Ej: Husillo a tuerca, Correa dentada, Piñón y cremallera...
