@@ -21,7 +21,11 @@
 - Actuadires de Diafragma Hidráulicos:
 
 ## 2.3. Actuadores Eléctricos
-- Actuadores Lineales:
+- Actuadores Lineales: Convierten el movimiento de rotación de un motor eléctrico a un movimiento lineal.
+
+<img width="547" height="387" alt="image" src="https://github.com/user-attachments/assets/8e6ad807-9005-49a4-b89a-5fec087b6c84" />
+
+
 - Actuadores Rotativos:
 - Actuadores de Leva:
 - Actuadores Piezoeléctricos:
