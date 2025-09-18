@@ -1,5 +1,5 @@
 - [SurcontrolAcademy](https://github.com/IvanCS-Chenfu/ESP32/wiki)
-   - [Introducción]()
+   - [Introducción Automatización Industrial](https://github.com/IvanCS-Chenfu/SurcontrolAcademy/wiki/Introducci%C3%B3n-a-la-Automatizaci%C3%B3n-Industrial)
    - [Sensores]()
    - [Actuadores]()
 - [Home](https://github.com/IvanCS-Chenfu/IvanCS-Chenfu/wiki)
