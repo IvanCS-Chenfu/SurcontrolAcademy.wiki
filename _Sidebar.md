@@ -2,5 +2,5 @@
    - [Introducción Automatización Industrial](https://github.com/IvanCS-Chenfu/SurcontrolAcademy/wiki/Introducci%C3%B3n-a-la-Automatizaci%C3%B3n-Industrial)
    - [Sensores](https://github.com/IvanCS-Chenfu/SurcontrolAcademy/wiki/Sensores)
    - [Actuadores](https://github.com/IvanCS-Chenfu/SurcontrolAcademy/wiki/Actuadores)
-   - [Sistemas de Control (PLC)]()
+   - [Sistemas de Control (PLC)](https://github.com/IvanCS-Chenfu/SurcontrolAcademy/wiki/Sistemas-de-Control-(PLC))
 - [Home](https://github.com/IvanCS-Chenfu/IvanCS-Chenfu/wiki)
