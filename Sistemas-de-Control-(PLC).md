@@ -64,7 +64,7 @@
 - Etiquetas: Identifica ubicaciones específicas. Facilitan las referencias a distintas partes del código.
 
 # 4. NORMA IEC 61131
-# 4.1. Lenguaje de Escalera o Ladder Diagram (LD):
+# 4.1. Lenguaje de Escalera o Ladder Diagram (LD)
 - Explicación: Similar a los diagramas eléctricos tradicionales. Utilizado para programar secuencias lógicas discretas y útil para los sistemas de control simples.
 
 <img width="845" height="383" alt="image" src="https://github.com/user-attachments/assets/786d3695-87e1-464f-a6ae-a20466ab838a" />
@@ -81,3 +81,31 @@
    - Cambio Fácil de Estado
    - Interfaz con Electricístas
    - Simulación y Verificación
+
+# 4.2. Diagrama de Bloques Funcionales (FBD)
+- Explicación: Representación gráfica de un proceso a través de bloques y diagramas. Es útil para operaciones complejas.
+
+<img width="1012" height="544" alt="image" src="https://github.com/user-attachments/assets/42148dc9-6bce-455f-ba17-89c808eb93ed" />
+
+- Características
+   - Representación Visual Modular
+   - Facilita la Modularidad
+   - Representación Clara de Relaciones Lógicas
+   - Mayor Flexibilidad en el Diseño
+   - Facilita la Solución de Problemas
+   - Enfoque Visual y Gráfico
+   - Adaptabilidad a Procesos Complejos
+   - Enfoque Basado en Bloques Reutilizables
+   - Facilita la Documentación
+   - Visualización Clara y Organizada
+
+## 4.3. Texto Estructurado (ST)
+- Explicación: Lenguaje de alto nivel. Bueno para lógica compleja y calculos matemáticos detallados.
+
+<img width="637" height="406" alt="image" src="https://github.com/user-attachments/assets/32b26d5b-8dea-4901-a74c-a1e0dda92f5a" />
+
+- Características
+   - Flexibilidad en la Expresión Lógica
+   -
+   -
+   -
