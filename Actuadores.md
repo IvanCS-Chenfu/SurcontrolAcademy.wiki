@@ -86,32 +86,32 @@
 
 
 ## 2.4. Actuadores Electromagnéticos
-- Motores de Corriente Continua (DC):
-- Motores de Corriente Alterna (AC):
-- Motores Paso a Paso:
-- Servomotores:
-- Motores Lineales:
-- Actuadores de Leva y Seguidor:
-- Actuadores de Husillo a Tuerca:
+- Motores de Corriente Continua (DC)
+- Motores de Corriente Alterna (AC)
+- Motores Paso a Paso
+- Servomotores
+- Motores Lineales
+- Actuadores de Leva y Seguidor
+- Actuadores de Husillo a Tuerca
 
 ## 2.5. Actuadores Piezoeléctricos
-- Actuadores de Desplazamiento:
-- Actuadores de Apilamiento (Stack Actuators):
-- Actuadores Piezoeléctricos Flexibles:
-- Actuadores Piezoeléctricos de Anillo (Anular Piezo Actuators):
-- Actuadores de Flexión (Bender Actuators):
+- Actuadores de Desplazamiento
+- Actuadores de Apilamiento (Stack Actuators)
+- Actuadores Piezoeléctricos Flexibles
+- Actuadores Piezoeléctricos de Anillo (Anular Piezo Actuators)
+- Actuadores de Flexión (Bender Actuators)
 
 ## 2.6. Actuadres Magnéticos
-- Solenoides:
-- Relés Magnéticos:
-- Motores Lineales de Inducción:
-- Motores de Correinte Continua (DC) con Colector de Deslizamiento:
-- Actuadores Magnéticos de Forma Cambiable:
-- Actuadores Magnéticos de Bolas:
-- Actuadores Magnéticos de Levitación:
+- Solenoides
+- Relés Magnéticos
+- Motores Lineales de Inducción
+- Motores de Correinte Continua (DC) con Colector de Deslizamiento
+- Actuadores Magnéticos de Forma Cambiable
+- Actuadores Magnéticos de Bolas
+- Actuadores Magnéticos de Levitación
 
 ## 2.7. Actuadores de Forma de Memoria
-- Aleaciones con Memoria de Forma (SMA):
-- Polímeros con Memoria de Forma (SMP):
-- Hidrogles con Memoria de Forma:
-- Materiales Conjugados con Memoria de Forma:
+- Aleaciones con Memoria de Forma (SMA)
+- Polímeros con Memoria de Forma (SMP)
+- Hidrogles con Memoria de Forma
+- Materiales Conjugados con Memoria de Forma
