@@ -21,16 +21,30 @@
 - Actuadires de Diafragma Hidráulicos:
 
 ## 2.3. Actuadores Eléctricos
-- Actuadores Lineales: Convierten el movimiento de rotación de un motor eléctrico a un movimiento lineal.
+- Actuadores Lineales: Convierten el movimiento de rotación de un motor eléctrico a un movimiento lineal. Ej: Husillo a tuerca, Correa dentada, Piñón y cremallera...
 
-<img width="547" height="387" alt="image" src="https://github.com/user-attachments/assets/8e6ad807-9005-49a4-b89a-5fec087b6c84" />
+<img width="303" height="164" alt="image" src="https://github.com/user-attachments/assets/8e6ad807-9005-49a4-b89a-5fec087b6c84" />
 
+- Actuadores Rotativos: Convierten energía eléctrica en movimiento de rotación. Ej: Motores paso a paso, Servomotores...
 
-- Actuadores Rotativos:
-- Actuadores de Leva:
-- Actuadores Piezoeléctricos:
-- Actuadores Lineales Guiados:
-- Actuadores Electromagnéticos:
+<img width="303" height="164" alt="image" src="https://github.com/user-attachments/assets/3fc5d6e0-019b-41fc-9aa6-76ef1226d213" />
+
+- Actuadores de Leva: Usan una leva giratoria para generar un movimiento lineal.
+
+<img width="200" height="164" alt="image" src="https://github.com/user-attachments/assets/13691180-8720-45c9-9d10-c243955a4f20" />
+
+- Actuadores Piezoeléctricos: Utilizan cristales piezoelectricos que generan movimiento cuando se le aplica un voltaje.
+
+<img width="500" height="164" alt="image" src="https://github.com/user-attachments/assets/a87e6ff2-7cf4-4fd8-9dc7-0edf67805f54" />
+
+- Actuadores Lineales Guiados: Aseguran un movimiento recto (mucha precisión y estabilidad).
+
+<img width="500" height="164" alt="image" src="https://github.com/user-attachments/assets/1efd1fe8-4eb9-4d5c-b383-ae8dcfd1dc38" />
+
+- Actuadores Electromagnéticos: Utilizan campos electromagnéticos para realizar movimientos. Ej: Solenoide...
+
+<img width="400" height="164" alt="image" src="https://github.com/user-attachments/assets/1a8e923a-f583-4f93-8e72-8c0dc66fb6c3" />
+
 
 ## 2.4. Actuadores Electromagnéticos
 - Motores de Corriente Continua (DC):
