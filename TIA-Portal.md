@@ -56,9 +56,9 @@
 
 <img width="445" height="607" alt="image" src="https://github.com/user-attachments/assets/837909ff-297a-43fe-80d8-c3bedc8e6daf" />
 
-- Go Online
-- Extended Go Online...
-- Go Offline
+- Go Online: Conectarse de forma Online con un PLC.
+- Extended Go Online: Establecer la configuración de esa conexión.
+- Go Offline: Desconectarse del PLC.
 - Use Only Legacy PG/PC Communication
 - Simulation
 - Stop Runtime/Simulation
@@ -74,7 +74,7 @@
 - Bacjup from Online Device
 - Hardware Detection
 - HMI Device Maintenance
-- Accesible Devices...
+- Accesible Devices: Encontrar todos los dispositivos que estén en nuestra red.
 - Start CPU
 - Stop CPU
 - Online & Diagnostics
@@ -83,7 +83,7 @@
 
 <img width="383" height="195" alt="image" src="https://github.com/user-attachments/assets/7984d98b-54f5-48ca-be7e-007cce6f987f" />
 
-- Settings
+- Settings: Modificar el Software (idioma, la fuente...)
 - Support Packages
 - Manage General Station Description Files (GSD)
 - Start Automation License Manager
@@ -99,8 +99,8 @@
 - Project Languages
 - Export Project Texts
 - Import Project Texts
-- Export CAx data...
-- Import CAx data...
+- Export CAx data: Exportar datos en Excel.
+- Import CAx data: Importar datos en Excel.
 - External Applications
 
 ### 3.1.8. Window
@@ -111,8 +111,8 @@
 - Minimize All
 - Next Editor
 - Previous Editor
-- Split Editor Space Vertically
-- Split Editor Space Horizontally
+- Split Editor Space Vertically: División vertical de las ventanas.
+- Split Editor Space Horizontally: División Horizontal de las ventanas.
 - Unsplit Editor Space
 - Save Window Layout as...
 - Restore Active Window Layout
@@ -127,7 +127,7 @@
 - Service & Support in Internet
 - Service & Support in TIA Portal
 - AI Powewed Online Support Chat
-- Installed Software...
+- Installed Software: Muestra la versión de TIA Portal instalada.
 
 ## 3.2. Project Tree
 ### 3.2.1. Devices
@@ -149,5 +149,15 @@
 #### 3.2.1.3. Card Reader/USB memory
 ### 3.2.2. Plant Objects
 
+## 3.3. Desplegable Inferior
+###
+
 # 3. FUNCIONAMIENTO
-##
+## 3.1. Properties
+
+<img width="1161" height="170" alt="image" src="https://github.com/user-attachments/assets/c3d730ed-8d62-488e-929b-20595fa5d3d5" />
+
+## 3.2. Info
+
+## 3.3. Diagnostics
+
