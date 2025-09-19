@@ -178,4 +178,4 @@
 # 4. DISPOSITIVOS
 ## 4.1. Añadir
 
-- Clicar en [Add New Device](#3.2.1.1. Proyectos)
+- Clicar en [Add New Device](#3.2.1.1.-Proyectos)
