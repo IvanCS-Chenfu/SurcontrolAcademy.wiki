@@ -17,5 +17,35 @@
 # 2.2. Guardar
 # 2.3. Abrir
 
+# 3. VENTANAS EN PROYECTO
+## 3.1. Project (Barra de Herramientas)
+
+<img width="360" height="447" alt="image" src="https://github.com/user-attachments/assets/9382461b-7319-4c69-9ef0-aeaf01c912b4" />
+
+- New: Crear un nuevo proyecto desde fuera de la interfaz de TIA Portal.
+- Open: Abrir un proyecto creado desde fuera de la interfaz de TIA Portal.
+- Migrate Project: Guardar un proyecto en una versión diferente de TIA Portal.
+- Close
+- Delete Project
+- Save / Save as: Guardar el proyecto.
+- Archive
+## 3.2. Project Tree
+### 3.2.1. Devices
+#### 3.2.1.1. Proyecto
+
+<img width="339" height="230" alt="image" src="https://github.com/user-attachments/assets/fedc0148-fc76-4c0b-a918-621241ac364c" />
+
+- Add new Device: Agregar PLCs, Pantallas, PCs Industriales...
+- Devices & Networks: Ver los dispositivos del proyecto y las comunicaciones entre ellos.
+- Ungrouped Devices
+- Security Settings
+- Cross-Device Functions
+- Common Data
+- Documentation Settings
+- Languages & Resources
+- Version Control Interface
+#### 3.2.1.2. OnDeline Access
+#### 3.2.1.3. Card Reader/USB memory
+### 3.2.2. Plant Objects
 # 3. FUNCIONAMIENTO
 ##
