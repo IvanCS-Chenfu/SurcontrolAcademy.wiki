@@ -123,6 +123,11 @@
 
 <img width="356" height="157" alt="image" src="https://github.com/user-attachments/assets/a0ca5f05-3916-447c-89b2-888c081a4740" />
 
+- Show Help
+- Service & Support in Internet
+- Service & Support in TIA Portal
+- AI Powewed Online Support Chat
+- Installed Software...
 
 ## 3.2. Project Tree
 ### 3.2.1. Devices
@@ -139,6 +144,7 @@
 - Documentation Settings
 - Languages & Resources
 - Version Control Interface
+
 #### 3.2.1.2. OnDeline Access
 #### 3.2.1.3. Card Reader/USB memory
 ### 3.2.2. Plant Objects
