@@ -157,7 +157,24 @@
 
 <img width="1161" height="170" alt="image" src="https://github.com/user-attachments/assets/c3d730ed-8d62-488e-929b-20595fa5d3d5" />
 
+- General: Información de un objeto seleccionado.
+
 ## 3.2. Info
 
+<img width="1164" height="119" alt="image" src="https://github.com/user-attachments/assets/329979f8-a538-46bf-a4fa-753afdac784b" />
+
+- General: Información de lo que vamos haciendo.
+- Cross-References: Detectar donde están escritas las variables.
+- Compile: Avisos sobre la compilación.
+
 ## 3.3. Diagnostics
+
+<img width="1153" height="65" alt="image" src="https://github.com/user-attachments/assets/41be2c12-9d7c-4174-b53c-13783b7add7c" />
+
+- Device Information
+- Connection Information
+- Alarm Display
+
+# 4. DISPOSITIVOS
+## 4.1. Añadir
 
