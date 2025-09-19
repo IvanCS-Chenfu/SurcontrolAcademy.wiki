@@ -29,6 +29,7 @@
 - Delete Project
 - Save / Save as: Guardar el proyecto.
 - Archive
+
 ## 3.2. Project Tree
 ### 3.2.1. Devices
 #### 3.2.1.1. Proyecto
@@ -47,5 +48,6 @@
 #### 3.2.1.2. OnDeline Access
 #### 3.2.1.3. Card Reader/USB memory
 ### 3.2.2. Plant Objects
+
 # 3. FUNCIONAMIENTO
 ##
