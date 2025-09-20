@@ -150,16 +150,13 @@
 ### 3.2.2. Plant Objects
 
 ## 3.3. Desplegable Inferior
-###
-
-# 3. FUNCIONAMIENTO
-## 3.1. Properties
+### 3.3.1. Properties
 
 <img width="1161" height="170" alt="image" src="https://github.com/user-attachments/assets/c3d730ed-8d62-488e-929b-20595fa5d3d5" />
 
 - General: Información de un objeto seleccionado.
 
-## 3.2. Info
+### 3.3.2. Info
 
 <img width="1164" height="119" alt="image" src="https://github.com/user-attachments/assets/329979f8-a538-46bf-a4fa-753afdac784b" />
 
@@ -167,7 +164,7 @@
 - Cross-References: Detectar donde están escritas las variables.
 - Compile: Avisos sobre la compilación.
 
-## 3.3. Diagnostics
+### 3.3.3. Diagnostics
 
 <img width="1153" height="65" alt="image" src="https://github.com/user-attachments/assets/41be2c12-9d7c-4174-b53c-13783b7add7c" />
 
@@ -184,5 +181,13 @@
 
 ## 4.2. Características
 ### 4.2.1. PLCs
-- Proj
+- ["Device"](#3211-Proyectos): Una vez introducido, aparecerá el PLC junto a varias características.
+
+<img width="330" height="508" alt="image" src="https://github.com/user-attachments/assets/32136cf4-83db-44d4-ad54-ee0b955401c0" />
+ 
+- Device Overview: Vemos que el PLC incluido tiene 1 carta de entradas y salidas analógicas (AI/AQ) y 2 cartas de entradas y salidas digitales (DI/DQ).
+
+<img width="381" height="538" alt="image" src="https://github.com/user-attachments/assets/203cbc98-eccf-48ae-a792-df4f1e2e887e" />
+
+- ["Properties"](#331-Properties)
 ## 4.3. Uso
