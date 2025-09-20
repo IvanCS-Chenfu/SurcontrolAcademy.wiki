@@ -181,3 +181,8 @@
 - Clicar en ["Add New Device"](#3211-Proyectos). Podremos elegir entre PLCs (Controllers), Pantallas Industriales (HMI) y PCs Industriales (PC Systems).
 
 <img width="876" height="534" alt="image" src="https://github.com/user-attachments/assets/0f15f9a3-ab68-4f10-b99e-1f075600f0fa" />
+
+## 4.2. Características
+### 4.2.1. PLCs
+- Proj
+## 4.3. Uso
