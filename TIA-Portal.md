@@ -181,13 +181,27 @@
 
 ## 4.2. Características
 ### 4.2.1. PLCs
-- ["Device"](#3211-Proyectos): Una vez introducido, aparecerá el PLC junto a varias características.
+#### 4.2.1.1. ["Device"](#3211-Proyectos)
 
 <img width="330" height="508" alt="image" src="https://github.com/user-attachments/assets/32136cf4-83db-44d4-ad54-ee0b955401c0" />
+
+- Device Configuration:
+- Online & Diagnostics: Si estamos en online o simulación mostraría las conexiones del PLC y el diagnóstico.
+- Software Units:
+- Program Blocks: Donde se encuentra toda la programación (bloques de funciones). Se puede programar en distintos lenguajes.
  
-- Device Overview: Vemos que el PLC incluido tiene 1 carta de entradas y salidas analógicas (AI/AQ) y 2 cartas de entradas y salidas digitales (DI/DQ).
+#### 4.2.1.2. Device Overview
 
 <img width="381" height="538" alt="image" src="https://github.com/user-attachments/assets/203cbc98-eccf-48ae-a792-df4f1e2e887e" />
 
-- ["Properties"](#331-Properties)
+- Vemos que el PLC incluido tiene 1 carta de entradas y salidas analógicas (AI/AQ) y 2 cartas de entradas y salidas digitales (DI/DQ).
+
+#### 4.2.1.3. ["Properties"](#331-Properties)
+
+<img width="835" height="84" alt="image" src="https://github.com/user-attachments/assets/d8065687-1c40-4758-8e76-d6be4f9f7fc1" />
+
+
+
+
+
 ## 4.3. Uso
