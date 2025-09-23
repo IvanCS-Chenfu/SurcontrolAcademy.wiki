@@ -17,6 +17,21 @@
 ## 2.2. Guardar
 ## 2.3. Abrir
 
+## 2.4. Archivar
+Para pasar el proyecto de un ordenador a otro, no se puede pasar la carpeta obtenida al guardar el proyecto. Se necesita archivar, transportar el proyecto, y luego desarchivar. Esto permite mover el proyecto sin que nada se corrompa.
+Clicamos en el apartado de ["Archive..."](#311-Project). Finalmente nos aparecerá lo siguiente.
+
+<img width="746" height="520" alt="image" src="https://github.com/user-attachments/assets/93eda54e-fd15-4fac-b5c1-8fbe19618a09" />
+
+## 2.5. Desarchivar
+Creo que es con open y dandole al proyecto archivado. Pero no estoy seguro ?¿?¿?¿
+
+## 2.6. Migrar
+Pasar de una versión inferior a una versión superior. Clicamos en el apartado de ["Migrate Project..."](#311-Project). Finalmente nos aparecerá lo siguiente.
+
+<img width="748" height="583" alt="image" src="https://github.com/user-attachments/assets/ab2bac35-199f-436e-b1ee-fc41888a21f5" />
+
+
 # 3. VENTANAS EN PROYECTO
 ## 3.1. Barra de Herramientas
 ### 3.1.1. Project
@@ -29,7 +44,7 @@
 - Close
 - Delete Project
 - Save / Save as: Guardar el proyecto.
-- Archive
+- Archive: Archivar el proyecto.
 
 ### 3.1.2. Edit
 
@@ -199,9 +214,6 @@
 #### 4.2.1.3. ["Properties"](#331-Properties)
 
 <img width="835" height="84" alt="image" src="https://github.com/user-attachments/assets/d8065687-1c40-4758-8e76-d6be4f9f7fc1" />
-
-
-
 
 
 ## 4.3. Uso
