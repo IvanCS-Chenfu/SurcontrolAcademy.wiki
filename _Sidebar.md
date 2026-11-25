@@ -1,6 +1,15 @@
-- [SurcontrolAcademy](https://github.com/IvanCS-Chenfu/ESP32/wiki)
-   - [Introducción Automatización Industrial](https://github.com/IvanCS-Chenfu/SurcontrolAcademy/wiki/Introducci%C3%B3n-a-la-Automatizaci%C3%B3n-Industrial)
-   - [Sensores](https://github.com/IvanCS-Chenfu/SurcontrolAcademy/wiki/Sensores)
-   - [Actuadores](https://github.com/IvanCS-Chenfu/SurcontrolAcademy/wiki/Actuadores)
-   - [Sistemas de Control (PLC)](https://github.com/IvanCS-Chenfu/SurcontrolAcademy/wiki/Sistemas-de-Control-(PLC))
-- [Home](https://github.com/IvanCS-Chenfu/IvanCS-Chenfu/wiki)
+## 🏠 Inicio
+
+- [Home](Home)
+
+## ⚙️ Automatización Industrial
+
+- [Automatización Industrial](Automatizacion-Industrial)
+
+## 🤖 Robótica Industrial y Colaborativa
+
+- [Robótica Industrial y Colaborativa](Robotica-Industrial-y-Colaborativa)
+
+## 🔙 Volver
+
+- [Wiki principal del ecosistema](https://github.com/IvanCS-Chenfu/IvanCS-Chenfu/wiki)
